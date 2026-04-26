@@ -1,0 +1,2 @@
+<b>RCFlightController</b> is a flight controller that has a F411 microcontroller, Plug-and-play GPS interface, Plug-and-play power module interface and RC Input port (with telemetry output) and a soft-serial port. All these interfaces are present on easy-to-use DF13 connectors. There are 4 main and 4 aux outputs on the board with <b>Redundant</b> power system. Board has SD-CARD socket for on-board logging and also includes on-board buzzer, and PinIO led + WS2812B Led. Additional WS2812B LEDS can be connected to the board using the 3 pin Servo-style interface.
+
