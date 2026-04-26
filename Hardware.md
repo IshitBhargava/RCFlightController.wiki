@@ -109,4 +109,4 @@ The hardware is based on the v1.0 and v1.1 boards, whose gerber files and fritzi
 
 # Assembly
 
-The Flight controller shows all the needed markings. You may refer to the below attached pictures for the assembly and pinout references on the next page.
+The Flight controller shows all the needed markings. You may refer to the below attached pictures for the assembly and pinout references on <a href="https://github.com/IshitBhargava/RCFlightController/wiki/Connecting-devices">Connecting-devices</a>
