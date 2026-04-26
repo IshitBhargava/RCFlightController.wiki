@@ -8,7 +8,7 @@ Tools needed for assembly:
 
 <hr>
 
-Component list: 
+Component list for 1 Flight Controller:
 
 <table border="1">
   <thead>
@@ -22,77 +22,77 @@ Component list:
     <tr>
       <td>Circuit Board</td>
       <td>1</td>
-      <td>~150.00</td>
+      <td>150.00</td>
     </tr>
     <tr>
       <td>WeAct STM32F411CEU6</td>
       <td>1</td>
-      <td>450.90</td>
+      <td>350.00</td>
     </tr>
     <tr>
       <td>GY-91 MPU6500+BMP280 Sensor module</td>
       <td>1</td>
-      <td>383.00</td>
+      <td>500.00</td>
     </tr>
     <tr>
       <td>BMP280 Module</td>
       <td>1</td>
-      <td>29.00</td>
+      <td>25.00</td>
     </tr>
     <tr>
       <td>HMC5883/QMC5883 Module</td>
       <td>1</td>
-      <td>~350.00</td>
+      <td>180.00</td>
     </tr>
     <tr>
       <td>WS2812B Pixel module</td>
       <td>1</td>
-      <td>~25.00</td>
+      <td>25.00</td>
     </tr>
     <tr>
       <td>Schottky diode</td>
       <td>1</td>
-      <td>~5.00</td>
+      <td>5.00</td>
     </tr>
     <tr>
       <td>Silicon diode</td>
       <td>1</td>
-      <td>~2.00</td>
+      <td>2.00</td>
     </tr>
     <tr>
       <td>DF13 4-Pos right-angle SMD-male</td>
-      <td>1</td>
-      <td>~40.00</td>
+      <td>2</td>
+      <td>100.00</td>
     </tr>
     <tr>
       <td>DF13 6-Pos right-angle SMD-male</td>
-      <td>1</td>
-      <td>~55.00</td>
+      <td>2</td>
+      <td>110.00</td>
     </tr>
     <tr>
       <td>3mm LED (any color of choice)</td>
       <td>1</td>
-      <td>~2.00</td>
+      <td>2.00</td>
     </tr>
     <tr>
       <td>Active buzzer</td>
       <td>1</td>
-      <td>~25.00</td>
+      <td>25.00</td>
     </tr>
     <tr>
       <td>SD Card reader module (Micro-sd card)</td>
       <td>1</td>
-      <td>~45.00</td>
+      <td>60.00</td>
     </tr>
     <tr>
       <td>Male header pins</td>
-      <td>1 Strip</td>
+      <td>2 Strip<sub>1</sub></td>
       <td>25.00</td>
     </tr>
     <tr>
       <td>Some connecting wire</td>
-      <td>1 Set</td>
-      <td>~30.00</td>
+      <td>1meter<sub>2</sub></td>
+      <td>30.00</td>
     </tr>
   </tbody>
 </table>
