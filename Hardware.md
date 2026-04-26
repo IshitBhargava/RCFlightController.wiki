@@ -4,6 +4,7 @@ The hardware is based on the v1.0 and v1.1 boards, whose gerber files and fritzi
 Tools needed for assembly:
 <ul>
 <li>Soldering Iron along with accessories (like soldering wire)</li>
+<li>Glue gun for securing buzzer and sd card socket</li>
 </ul>
 
 <hr>
@@ -86,13 +87,16 @@ Component list for 1 Flight Controller:
     </tr>
     <tr>
       <td>Male header pins</td>
-      <td>2 Strip<sub>1</sub></td>
+      <td>2 Strip<sup>1</sup></td>
       <td>25.00</td>
     </tr>
     <tr>
       <td>Some connecting wire</td>
-      <td>1meter<sub>2</sub></td>
+      <td>1meter<sup>2</sup></td>
       <td>30.00</td>
     </tr>
   </tbody>
 </table>
+
+> <sup>1</sup> more strips may be needed if excessive wastage is done in cutting of headers. 1 strip = 40 header pins.
+> <sup>2</sup> silicone wire of 24awg is recommended as it is easy to work with and is very flexible
