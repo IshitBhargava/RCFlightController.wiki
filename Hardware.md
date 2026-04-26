@@ -99,4 +99,5 @@ Component list for 1 Flight Controller:
 </table>
 
 > <sup>1</sup> more strips may be needed if excessive wastage is done in cutting of headers. 1 strip = 40 header pins.
+ 
 > <sup>2</sup> silicone wire of 24awg is recommended as it is easy to work with and is very flexible
