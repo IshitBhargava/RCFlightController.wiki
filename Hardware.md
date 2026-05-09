@@ -12,7 +12,7 @@ The hardware is based on the v1.0 and v1.1 boards, whose gerber files and fritzi
 
 <hr>
 
-# Component list for 1 Flight Controller:
+# Component list for 1 Flight Controller
 
 <table border="1">
   <thead>
