@@ -20,4 +20,4 @@ In the stock firmware, you will find that no sensors are enabled (except the gyr
 <li><code>save</code>
 </ol>
 
-<sup>1</sup>On some boards, it might not work and <code>set mag_hardware = HMC5883</code> might be needed. 
+<sup>1</sup> = On some boards, it might not work and <code>set mag_hardware = HMC5883</code> might be needed. 
