@@ -23,3 +23,9 @@ In the stock firmware, you will find that no sensors are enabled (except the gyr
 <sup>1</sup> = On some boards, it might not work and <code>set mag_hardware = HMC5883</code> might be needed. 
 
 <hr>
+
+# Other Settings
+
+Other than this, you will need to do more configuring using the various tabs - ports, configuration, RX, calibration, etc. The above steps are for basic configuring and this enables all sensors of the controller.
+
+<hr>
