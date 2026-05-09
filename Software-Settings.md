@@ -14,7 +14,10 @@ The board comes with the first ADC configured for voltage monitoring and the sec
 In the stock firmware, you will find that no sensors are enabled (except the gyro, which is auto-probed by the software). However, for stable flight, you need at-least an accelerometer, and preferably, a compass and a baro (GNSS units can also be added). the accelerometer, gyroscope, barometer and the compass is available on-board and the following commands will enable them. then they can be calibrated:
 
 <ol>
-<li><code>set mag_hardware = QMC5883</code><super>1</super>
+<li><code>set mag_hardware = QMC5883</code><sup>1</sup>
 <li><code>set baro_hardware = BMP280</code>
 <li><code>set acc_hardware = MPU6500</code>
+<li><code>save</code>
 </ol>
+
+<sup>1</sup>On some boards, it might not work and <code>set mag_hardware = HMC5883</code> might be needed. 
