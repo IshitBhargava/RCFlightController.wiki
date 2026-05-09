@@ -4,7 +4,7 @@ The hardware is based on the v1.0 and v1.1 boards, whose gerber files and fritzi
 
 <hr>
 
-# Tools needed for assembly:
+# Tools needed for assembly
 <ul>
 <li>Soldering Iron along with accessories (like soldering wire)</li>
 <li>Glue gun for securing buzzer and sd card socket</li>
