@@ -29,3 +29,7 @@ In the stock firmware, you will find that no sensors are enabled (except the gyr
 Other than this, you will need to do more configuring using the various tabs - ports, configuration, RX, calibration, etc. The above steps are for basic configuring and this enables all sensors of the controller.
 
 <hr>
+
+# Betaflight Settings
+
+In INAV, you can directly use the configurator. However, with BetaFlight, you need to run the .txt file on the master-branch in the CLI tab of the configurator.
